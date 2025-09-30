@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	<h1>Following Music</h1>
+	<h2><title>Radiohead Music</title></h2>
+	<h2>This page is made for the purpose to talk about their music</h2>
+	<h2>An image of the album cover along with a link to find it on spotify and its name next to it will be shown.</h2>
+	<h3>-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</h3>
+	<h2>here will be provided info on their spotify and an album shop</h2>
+	<h3>firt link: redirects you to their spotify</h3>
+	<h3>second link: redirects you to an online album shop</h3>
+	
+<a href="https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb" style="
+    padding: 20px 50px;      /* doubled padding */
+    font-size: 32px;          /* doubled text size */
+    color: white;
+    background: transparent;
+    border: 6px solid white;  /* doubled border thickness */
+    border-radius: 16px;      /* proportional rounding */
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+"
+onmouseover="this.style.background='red'; this.style.color='black';"
+onmouseout="this.style.background='transparent'; this.style.color='white';"
+>Here</a>
+<h6>-</h6>
+<a href="https://eu.rarevinyl.com/collections/radiohead?shpxid=efb33a82-e03d-48ef-8a14-3944e8407854" style="
+    padding: 20px 50px;      /* doubled padding */
+    font-size: 32px;          /* doubled text size */
+    color: white;
+    background: transparent;
+    border: 6px solid white;  /* doubled border thickness */
+    border-radius: 16px;      /* proportional rounding */
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+"
+onmouseover="this.style.background='red'; this.style.color='black';"
+onmouseout="this.style.background='transparent'; this.style.color='white';"
+>Here</a>
+	
+	  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+
+      /* background image */
+      background-image: url("https://wallpaper-house.com/data/out/9/wallpaper2you_365234.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      /* text */
+      color: white;
+      text-align: center;   /* centers all text horizontally */
+      font-family: Arial, sans-serif;
+    }
+  </style>
+
+
+	
+	
+	
+	
+	</head>
+	
+<body>
+
+
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Six Spaces Layout</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      padding: 15px;
+    }
+
+    .card img {
+      width: 120px;
+      height: auto;
+      border-radius: 8px;
+      margin-right: 20px;
+    }
+
+    .card-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .card-content h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.2rem;
+      color: #333;
+    }
+
+    .card-content a {
+      text-decoration: none;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      background: #007bff;
+      color: #fff;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      width: fit-content;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  
+
+
+
+ <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Six Spaces Layout</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      background: rgba(255,255,255,0.05);
+      border-radius: 12px;
+      overflow: hidden;
+      padding: 20px;
+    }
+
+    .card img {
+      width: 120px;
+      height: auto;
+      border-radius: 8px;
+      margin-right: 20px;
+    }
+
+    .card-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .card-content h3 {
+      margin: 0 0 15px 0;
+      font-size: 1.4rem;
+      color: white;
+    }
+
+    /* Button Style (from your snippet) */
+    .btn {
+      padding: 20px 50px;
+      font-size: 32px;
+      color: white;
+      background: transparent;
+      border: 6px solid white;
+      border-radius: 16px;
+      text-decoration: none;
+      display: inline-block;
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .btn:hover {
+      background: red;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Space 1 -->
+    <div class="card">
+      <img src="https://audiofederation.com/wp-content/uploads/2014/10/radiohead-amnesiac.jpg" alt="Amnesiac">
+      <div class="card-content">
+        <h3>Amnesiac</h3>
+        <a href="https://open.spotify.com/album/1HrMmB5useeZ0F5lHrMvl0" class="btn">Here</a>
+      </div>
+    </div>
+
+    <!-- Space 2 -->
+    <div class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.mh15XUUqSdkfcraIgd5S4wAAAA?pid=Api&P=0&h=180" alt="Pablo Honey">
+      <div class="card-content">
+        <h3>Pablo Honey</h3>
+        <a href="https://open.spotify.com/album/3gBVdu4a1MMJVMy6vwPEb8" class="btn">Here</a>
+      </div>
+    </div>
+
+    <!-- Space 3 -->
+    <div class="card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.Uy1yHAHhxS-TU3Qn7L2HKwHaHa?pid=Api&P=0&h=180" alt="Kid A">
+      <div class="card-content">
+        <h3>Kid A</h3>
+        <a href="https://open.spotify.com/album/6GjwtEZcfenmOf6l18N7T7" class="btn">Here</a>
+      </div>
+    </div>
+
+    <!-- Space 4 -->
+    <div class="card">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8c/77/14/8c771429-61c0-af72-418d-c60c376daa83/634904032463.png/1200x1200bf-60.jpg" alt="In Rainbows">
+      <div class="card-content">
+        <h3>In Rainbows</h3>
+        <a href="https://example.com" class="btn">Here</a>
+      </div>
+    </div>
+
+    <!-- Space 5 -->
+    <div class="card">
+      <img src="http://xonomax.com/cdn/shop/files/598135.jpg?v=1726223851" alt="OK Computer">
+      <div class="card-content">
+        <h3>OK Computer</h3>
+        <a href="https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE" class="btn">Here</a>
+      </div>
+    </div>
+
+    <!-- Space 6 -->
+    <div class="card">
+      <img src="https://images.sumup.com/img_4AC2Q839G29A8SDCZ6JK78C5DF/image.png" alt="The Bends">
+      <div class="card-content">
+        <h3>The Bends</h3>
+        <a href="https://open.spotify.com/album/35UJLpClj5EDrhpNIi4DFg" class="btn">Here</a>
+
+
+
+
+</body>
+
+
+
+
+
+</html>
